@@ -1,0 +1,10 @@
+<svg width="120" height="40" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+  </defs>
+  <rect width="36" height="36" rx="8" fill="url(#grad)"/>
+  <text x="45" y="26" font-family="'Inter', sans-serif" font-size="20" font-weight="700" fill="#1e293b">unbundl</text>
+</svg>
